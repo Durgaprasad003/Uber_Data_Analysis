@@ -26,3 +26,46 @@ Mileage distribution shows most trips are short (< 40 miles).
 Ride activity is time-dependent (day vs night variations).
 
 Certain days/months show higher ride frequency.
+
+
+## 🔎 Steps in Analysis
+
+Data Loading & Inspection
+
+Loaded CSV file into Pandas DataFrame.
+
+Checked shape, datatypes, and missing values.
+
+Data Cleaning & Preprocessing
+
+Filled missing values in PURPOSE with "NOT".
+
+Converted START_DATE and END_DATE into datetime format.
+
+Extracted:
+
+Date
+
+Hour of trip
+
+Day of week
+
+Month
+
+Created "day-night" feature based on time intervals.
+
+Dropped null records for consistent analysis.
+
+Data Visualization
+
+📊 Count plots for categories and purposes.
+
+🌞 Day vs Night distribution.
+
+📅 Trips per Month (line plots).
+
+🗓 Day of Week Analysis (bar plots).
+
+📦 Boxplots & Distribution plots for miles traveled.
+
+
